@@ -1,0 +1,25 @@
+﻿body {
+    margin: 0;
+    overflow: hidden;
+}
+
+/* canvas */
+#sky {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* svg */
+#meteors {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: auto;
+}
